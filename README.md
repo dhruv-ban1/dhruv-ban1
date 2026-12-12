@@ -23,13 +23,13 @@
 - 💬 Ask me about PyTorch, Transformers, LLMs, Agentic AI, and Mathematical Modeling.
 
 \<p align="center">
-&#x20; \<a href="YOUR_LINKEDIN_URL">
+&#x20; \<a href="https://www.linkedin.com/in/dhruv-bansal-9150b1256/">
 &#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
 &#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
+&#x20; \<a href="mailto\:db962840@gmail.com">
 &#x20;   \<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
 &#x20; \</a>
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+&#x20; \<a href="[https://github.com/dhruv-ban1](https://github.com/YOUR_USERNAME)">
 &#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
 &#x20; \</a>
 \</p>

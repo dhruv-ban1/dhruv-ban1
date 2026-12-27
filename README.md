@@ -100,7 +100,7 @@
 
 ### 🐍 Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/dhruv-ban1/dhruv-ban1/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/dhruv-ban1/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
